@@ -1,0 +1,184 @@
+* {
+	margin: 0px;
+	padding: 0px;
+	border: none;
+	box-sizing: border-box;
+}
+
+.urbanist-main {
+  font-family: "Urbanist", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+body {
+	background-color: white;
+	color: black;
+}
+
+header {
+	position: sticky;
+	top: 0;
+	margin: 0px;
+	padding: 20px;
+	background-color: #0B3D91;
+	transition: font-weight 0.2s;
+	text-align: center;
+	z-index: 100;
+}
+
+nav div {
+	margin-top: 10px;
+}
+
+nav div a{
+	text-decoration: none;
+	color: white;
+	transition: font-weight 0.2s;
+}
+
+nav div a:hover{
+	color: #B5E1FF;
+	font-weight: bold;
+}
+
+main{
+	position: relative;
+	margin: 40px;
+	background-color: #B5E1FF; 
+}
+
+ul {
+	list-style-position: inside; /*Considerar los puntos como parte del contenido*/
+}
+
+h1 {
+	color: white;
+}
+
+h2{
+	margin: 0px;
+	padding: 10px;
+}
+
+.subtitulo{
+	position: sticky;
+	top: 14%;
+	background-color: #0B3D91;
+	margin-bottom: 10px;
+	border-bottom: 1px solid white;
+}
+
+h3{
+	margin: 5px 5px 0px;
+	padding: 5px 5px 0px;
+}
+
+h5 {
+	margin: 5px 5px 0px;
+	padding: 5px 5px 0px;
+}
+
+
+p {
+	margin: 5px;
+}
+
+#principal-columnas{
+	margin: 0px 20px 20px 20px;
+	padding: 20px;
+	gap: 5px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between; 
+	align-items: stretch;
+}
+
+.columna{
+	flex:1;
+	margin: 0px 10px 10px 10px ;
+	padding: 20px;
+	text-align: center;
+	background-color: #0B3D91;
+	color: white;
+	border-radius: 10px;
+	box-shadow: 2px 2px 8px gray;
+	transition: background-color 0.3s, transform 0.3s, color 0.3s;
+}
+
+.columna:hover {
+	background-color: #FFFFFF;
+	color: black;
+	transform: scale(1.05);
+	
+}
+
+.avances-list{
+	margin: 0px 10px 10px 10px;
+	padding: 20px;
+	text-align:left;
+}
+
+.desafios {
+	margin-bottom: 0px;
+	border-left: 5px solid #0B3D91;
+}
+
+
+.imgPortada {
+	width: 300px;
+	height: 150px;
+}
+
+/*Icono flotante*/
+.imgEspolLogo {
+	position: absolute;
+	bottom: 5px;
+	right: 3px;
+	width: 35px;
+	height: 75px;
+}
+
+footer {
+	bottom: 0;
+	margin: 0px;
+	padding: 20px;
+	text-align: center;
+	background-color: #E0E0E0;
+}
+
+
+/*Dispositivos moviles*/
+@media (max-width: 480px) {
+	
+	main {
+		background-color: white; 
+		margin: 0%;
+		padding: 0%;
+		font-size: 16px;
+	}
+	
+	#principal-columnas{
+		margin: 0px 2px 2px 2px;
+		padding: 10px;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between; 
+		align-items: center;
+	}
+	
+	.columna{
+		margin: 0px 2px 2px 2px ;
+		padding: 20px;
+	}
+	
+	.imgPortada {
+		width: 225px;
+		height: 150px;
+	}
+	
+	.subtitulo{
+		top: 23%;
+	}
+
+}
